@@ -1,6 +1,6 @@
 trash-cli==0.12.9.14
 dtrx==7.1
-beets==1.3.17
+beets==2.10.0
 discogs-client==2.2.1
 
 git+git://github.com/sbarakat/beets-copyartifacts@dac4a1605111e24bb5b498aa84cead7c87480834#egg=beets-copyartifacts
